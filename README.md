@@ -1,2 +1,2 @@
 # BLACK_ICE_PROJECT
-BIP.
+Some game files ripped directly from UGS, and some made by me.
